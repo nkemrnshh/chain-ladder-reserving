@@ -1,0 +1,36 @@
+== Chain-ladder and Mack (from step 3) ==
+Total reserve: 18,680,856  Mack total s.e.: 2,441,364 
+
+Running the bootstrap (10,000 simulations each)...
+Done.
+
+== 1. Reserve by origin year: bootstrap (over-dispersed Poisson) against Mack ==
+ origin cl_reserve boot_mean boot_sd boot_cv      p75      p95     p995 mack_se mack_cv
+      1          0         0       0      NA        0        0        0       0      NA
+      2      94634     96292  115969   1.204   150016   317868   542249   71835   0.759
+      3     469511    470143  218021   0.464   601297   873113  1158325  119474   0.254
+      4     709638    713603  262387   0.368   874719  1176325  1533900  131573   0.185
+      5     984889    993782  307804   0.310  1182959  1537571  1941582  260530   0.265
+      6    1419459   1426209  378591   0.265  1664196  2089966  2528608  410407   0.289
+      7    2177641   2187495  499324   0.228  2497270  3066018  3709722  557796   0.256
+      8    3920301   3949753  799203   0.202  4448330  5348392  6309070  874882   0.223
+      9    4278972   4317647 1062234   0.246  4965008  6206616  7550717  970960   0.227
+     10    4625811   4698823 1986925   0.423  5861862  8130819 11454720 1362981   0.295
+  Total   18680856  18853748 2960107   0.157 20697117 23900674 27716383 2441364   0.131
+
+
+== 2. Total reserve distribution ==
+                            source     mean      sd    cv skewness      p50      p75      p95     p995
+ Bootstrap, over-dispersed Poisson 18853748 2960107 0.157     0.35 18706058 20697117 23900674 27716383
+                  Bootstrap, gamma 18857352 2966392 0.157     0.33 18691799 20716267 24002688 27583689
+        Mack, normal approximation 18680856 2441364 0.131     0.00 18680856 20327531 22696542 24969393
+
+Margin above the mean (over-dispersed Poisson bootstrap):
+  75th percentile: 9.8%
+  95th percentile: 26.8%
+  99.5th percentile: 47%
+
+The bootstrap covers parameter and process risk under the model and does NOT include the tail,
+model error or calendar-year effects. The tail table from step 3 is not part of these ranges.
+
+Done. Please send output/step4_log.txt and the two PNG files in output/.

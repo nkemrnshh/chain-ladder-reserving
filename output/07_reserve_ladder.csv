@@ -1,0 +1,12 @@
+"scenario","group","total_reserve","change_vs_selected","percentile_in_bootstrap"
+"Bornhuetter-Ferguson, base prior","Cross-check",16863789,-0.097,25.5
+"Cape Cod","Cross-check",17469928,-0.065,33
+"Volume-weighted, last 3 years","Averaging",17897559,-0.042,38.8
+"Chain-ladder, volume-weighted, tail 1.00 (SELECTED)","Selected",18680856,0,49.6
+"Bootstrap mean (over-dispersed Poisson)","Model",18853748,0.009,52.2
+"Simple average, all years","Averaging",18883073,0.011,52.6
+"Chain-ladder, tail 1.01","Tail",19211245,0.028,57.1
+"Chain-ladder, tail 1.02","Tail",19741635,0.057,63.6
+"Chain-ladder, tail 1.05","Tail",21332803,0.142,81
+"Latest diagonal only","Averaging",21927654,0.174,85.5
+"Chain-ladder, tail 1.10","Tail",23984750,0.284,95.2

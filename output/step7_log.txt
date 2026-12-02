@@ -1,0 +1,74 @@
+== 1. Reserve by origin year ==
+ origin   latest selected_chain_ladder mack_se bootstrap_mean bootstrap_sd bootstrap_p95 bf_reserve
+      1  3901463                     0       0              0            0             0          0
+      2  5339085                 94634   71835          96292       115969        317868      87132
+      3  4909315                469511  119474         470143       218021        873113     436704
+      4  4588268                709638  131573         713603       262387       1176325     670133
+      5  3873311                984889  260530         993782       307804       1537571    1014239
+      6  3691712               1419459  410407        1426209       378591       2089966    1389412
+      7  3483130               2177641  557796        2187495       499324       3066018    1924595
+      8  2864498               3920301  874882        3949753       799203       5348392    2890754
+      9  1363294               4278972  970960        4317647      1062234       6206616    3794150
+     10   344014               4625811 1362981        4698823      1986925       8130819    4656670
+  Total 34358090              18680856 2441364       18853748      2960107      23900674   16863789
+ cape_cod_reserve
+                0
+            90264
+           452401
+           694220
+          1050694
+          1439352
+          1993771
+          2994657
+          3930524
+          4824045
+         17469928
+
+
+== 2. Total reserve under each method and assumption ==
+                                            scenario       group total_reserve change_vs_selected
+                    Bornhuetter-Ferguson, base prior Cross-check      16863789             -0.097
+                                            Cape Cod Cross-check      17469928             -0.065
+                       Volume-weighted, last 3 years   Averaging      17897559             -0.042
+ Chain-ladder, volume-weighted, tail 1.00 (SELECTED)    Selected      18680856              0.000
+             Bootstrap mean (over-dispersed Poisson)       Model      18853748              0.009
+                           Simple average, all years   Averaging      18883073              0.011
+                             Chain-ladder, tail 1.01        Tail      19211245              0.028
+                             Chain-ladder, tail 1.02        Tail      19741635              0.057
+                             Chain-ladder, tail 1.05        Tail      21332803              0.142
+                                Latest diagonal only   Averaging      21927654              0.174
+                             Chain-ladder, tail 1.10        Tail      23984750              0.284
+ percentile_in_bootstrap
+                    25.5
+                    33.0
+                    38.8
+                    49.6
+                    52.2
+                    52.6
+                    57.1
+                    63.6
+                    81.0
+                    85.5
+                    95.2
+
+
+== 3. Back-test recap (from step 6) ==
+               method ae_total    mae   rmse origins_actual_above
+         Chain-ladder    1.167 153987 196837                    7
+ Bornhuetter-Ferguson    1.244 167041 222078                    8
+             Cape Cod    1.247 168058 223018                    8
+All three methods expected fewer claims than emerged in the latest diagonal. This is one diagonal,
+so it does not justify changing the selected method.
+
+
+== 4. Selected estimate and range ==
+Selected best estimate (chain-ladder, tail 1.00): 18,680,856 
+Bootstrap 5th to 95th percentile: 14,284,324 to 23,900,674 
+Bootstrap 75th / 99.5th percentile: 20,697,117 / 27,716,383 
+Cross-checks (Bornhuetter-Ferguson to Cape Cod): 16,863,789 to 17,469,928 
+Tail 1.00 to 1.05: 18,680,856 to 21,332,803 
+
+The bootstrap range does not include the tail, the choice of method or a calendar-year effect.
+The tail sensitivity and the cross-checks are shown separately because the triangle cannot test them.
+
+Done. Please send output/step7_log.txt and the two PNG files in output/.

@@ -1,0 +1,20 @@
+"object","kind","shape","names","exposure_hint"
+"ABC","triangle/matrix","11 x 11","1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",FALSE
+"AutoBI","list","3 elements","AutoBIPaid, AutoBIClosed, AutoBIReportedCounts",FALSE
+"GenIns","triangle/matrix","10 x 10","1, 2, 3, 4, 5, 6, 7, 8, 9, 10",FALSE
+"GenInsLong","data.frame","55 x 3","accyear, devyear, incurred claims",FALSE
+"M3IR5","triangle/matrix","14 x 14","1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14",FALSE
+"MCLincurred","triangle/matrix","7 x 7","1, 2, 3, 4, 5, 6, 7",FALSE
+"MCLpaid","triangle/matrix","7 x 7","1, 2, 3, 4, 5, 6, 7",FALSE
+"MW2008","triangle/matrix","9 x 9","1, 2, 3, 4, 5, 6, 7, 8, 9",FALSE
+"MW2014","triangle/matrix","17 x 17","0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16",FALSE
+"MedMal","list","4 elements","MedMalReported, MedMalPaid, MedMalOutstanding, MedMalOpen",FALSE
+"Mortgage","triangle/matrix","9 x 9","1, 2, 3, 4, 5, 6, 7, 8, 9",FALSE
+"RAA","triangle/matrix","10 x 10","1, 2, 3, 4, 5, 6, 7, 8, 9, 10",FALSE
+"UKMotor","triangle/matrix","7 x 7","1, 2, 3, 4, 5, 6, 7",FALSE
+"USAAincurred","triangle/matrix","10 x 10","1, 2, 3, 4, 5, 6, 7, 8, 9, 10",FALSE
+"USAApaid","triangle/matrix","10 x 10","1, 2, 3, 4, 5, 6, 7, 8, 9, 10",FALSE
+"auto","list","3 elements","PersonalAutoPaid, PersonalAutoIncurred, CommercialAutoPaid",FALSE
+"liab","list","2 elements","GeneralLiab, AutoLiab",FALSE
+"qincurred","triangle/matrix","12 x 45","1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45",FALSE
+"qpaid","triangle/matrix","12 x 45","1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45",FALSE

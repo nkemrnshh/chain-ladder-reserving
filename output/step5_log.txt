@@ -1,0 +1,55 @@
+== 1. The a priori ultimate ==
+Share of ultimate reported, by origin year:
+ [1] 1.0000 0.9826 0.9127 0.8661 0.7973 0.7223 0.6153 0.4222 0.2416 0.0692
+
+Chain-ladder ultimates, origins 1 to 4: 3,901,463, 5,433,719, 5,378,826, 5,297,906 
+Base prior (mean of those four):           5,002,978 
+Mean of all ten chain-ladder ultimates:    5,303,895 
+Cape Cod prior (equal exposure):           5,182,802 
+First-year claims range from 290,507 to 443,160 across origin years (volume is not exactly constant).
+
+
+== 2. Reserve by origin year ==
+ origin   latest share_reported cl_reserve bf_reserve cape_cod_reserve bf_minus_cl
+      1  3901463         1.0000          0          0                0           0
+      2  5339085         0.9826      94634      87132            90264       -7502
+      3  4909315         0.9127     469511     436704           452401      -32807
+      4  4588268         0.8661     709638     670133           694220      -39505
+      5  3873311         0.7973     984889    1014239          1050694       29350
+      6  3691712         0.7223    1419459    1389412          1439352      -30047
+      7  3483130         0.6153    2177641    1924595          1993771     -253046
+      8  2864498         0.4222    3920301    2890754          2994657    -1029547
+      9  1363294         0.2416    4278972    3794150          3930524     -484822
+     10   344014         0.0692    4625811    4656670          4824045       30859
+  Total 34358090             NA   18680856   16863789         17469928    -1817067
+
+
+== 3. Sensitivity of the BF reserve to the a priori ultimate ==
+                         prior_name   prior total_reserve origins_8_to_10 change_vs_cl_total
+                        4.0 million 4000000      13482999         9067857             -0.278
+                        4.5 million 4500000      15168374        10201339             -0.188
+                        5.0 million 5000000      16853749        11334821             -0.098
+    Base rule (mean of origins 1-4) 5002978      16863789        11341573             -0.097
+                           Cape Cod 5182802      17469929        11749227             -0.065
+ Mean of all chain-ladder ultimates 5303895      17878102        12023739             -0.043
+                        5.5 million 5500000      18539124        12468303             -0.008
+                        6.0 million 6000000      20224499        13601785              0.083
+
+Chain-ladder total reserve: 18,680,856 
+The prior at which BF gives the same total as chain-ladder: 5,542,047 
+Origins 8 to 10 account for 67 % of the BF total with the base prior.
+
+
+== 4. Position in the step 4 bootstrap distribution (over-dispersed Poisson) ==
+                    estimate total_reserve percentile_in_bootstrap
+              BF, base prior      16863789                    25.5
+                    Cape Cod      17469929                    33.0
+                Chain-ladder      18680856                    49.6
+ Chain-ladder with tail 1.05      21332803                    81.0
+ Chain-ladder with tail 1.10      23984750                    95.2
+
+
+BF gives no standard error here: it is a point estimate whose spread depends on how much the
+prior is trusted. The prior is the main assumption, and it is not tested by the triangle.
+
+Done. Please send output/step5_log.txt and the two PNG files in output/.

@@ -1,0 +1,44 @@
+== 1. Fitted on the training triangle ==
+Volume-weighted factors: 3.4742 1.7041 1.4609 1.1618 1.0958 1.1011 1.0501 1.063 
+BF a priori ultimate (mean of training origins 1-4): 4,902,453 
+Cape Cod prior: 4,890,444 
+
+== 2. Claims paid in the latest calendar year: actual against expected ==
+ origin dev_from dev_to  latest  actual  exp_cl exp_bf exp_cc ae_cl ae_bf ae_cc
+      1        9     10 3833515   67948       0      0      0    NA    NA    NA
+      2        8      9 4914039  425046  309629 290590 289878 1.373 1.463 1.466
+      3        7      8 4628910  280405  231680 219825 219286 1.210 1.276 1.279
+      4        6      7 4381982  206286  443060 403300 402312 0.466 0.511 0.513
+      5        5      6 3402672  470639  325851 348592 347739 1.444 1.350 1.353
+      6        4      5 2985752  705960  482991 506857 505616 1.462 1.393 1.396
+      7        3      4 2419861 1063269 1115232 988473 986052 0.953 1.076 1.078
+      8        2      3 1421128 1443370 1000686 886232 884061 1.442 1.629 1.633
+      9        1      2  376686  986608  931994 896318 894122 1.059 1.101 1.103
+
+Origin 1 goes from development year 9 to 10, which the training triangle cannot see. The tail of 1.00
+predicts no further claims, so its actual-to-expected ratio is undefined.
+
+
+== 3. Summary (origin years 1 to 9) ==
+               method total_expected total_actual ae_total ae_origins_2_to_9 mean_error    mae   rmse
+         Chain-ladder        4841124      5649531    1.167             1.153      89823 153987 196837
+ Bornhuetter-Ferguson        4540186      5649531    1.244             1.229     123261 167041 222078
+             Cape Cod        4529064      5649531    1.247             1.232     124496 168058 223018
+ origins_actual_above
+                    7
+                    8
+                    8
+
+ae_total is actual divided by expected: above 1 means more claims emerged than the method expected.
+
+
+== 4. Newest origin year, first development year ==
+Chain-ladder cannot predict it (no data yet). BF and Cape Cod use the prior and the first-year share.
+  method expected actual actual_over_expected
+      BF   362267 344014                0.950
+ CapeCod   361379 344014                0.952
+
+The full-triangle factor from development year 9 to 10 (first observed here): 1.0177 
+The full-triangle chain-ladder in step 3 uses it. The tail beyond year 10 is still an assumption.
+
+Done. Please send output/step6_log.txt and the two PNG files in output/.

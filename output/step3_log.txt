@@ -1,0 +1,88 @@
+== 1. Chain-ladder, volume-weighted factors, tail 1.00 ==
+Volume-weighted age-to-age factors:
+[1] 3.4906 1.7473 1.4574 1.1739 1.1038 1.0863 1.0539 1.0766 1.0177
+
+Development pattern (share of ultimate claims reported by each development year):
+ dev_year cdf_to_ultimate share_developed
+        1         14.4466          0.0692
+        2          4.1387          0.2416
+        3          2.3686          0.4222
+        4          1.6252          0.6153
+        5          1.3845          0.7223
+        6          1.2543          0.7973
+        7          1.1547          0.8661
+        8          1.0956          0.9127
+        9          1.0177          0.9826
+       10          1.0000          1.0000
+
+By origin year:
+ origin  latest ultimate reserve share_developed
+      1 3901463  3901463       0          1.0000
+      2 5339085  5433719   94634          0.9826
+      3 4909315  5378826  469511          0.9127
+      4 4588268  5297906  709638          0.8661
+      5 3873311  4858200  984889          0.7973
+      6 3691712  5111171 1419459          0.7223
+      7 3483130  5660771 2177641          0.6153
+      8 2864498  6784799 3920301          0.4222
+      9 1363294  5642266 4278972          0.2416
+     10  344014  4969825 4625811          0.0692
+
+Total latest: 34,358,090  total ultimate: 53,038,946  TOTAL RESERVE: 18,680,856 
+
+
+== 2. Mack standard errors ==
+Largest difference between my ultimates and the package's: 0.000000007450581 (should be about 0)
+
+Package default (sigma for the last factor from a log-linear fit):
+ origin  latest ultimate reserve mack_se    cv
+      1 3901463  3901463       0       0    NA
+      2 5339085  5433719   94634   71835 0.759
+      3 4909315  5378826  469511  119474 0.254
+      4 4588268  5297906  709638  131573 0.185
+      5 3873311  4858200  984889  260530 0.265
+      6 3691712  5111171 1419459  410407 0.289
+      7 3483130  5660771 2177641  557796 0.256
+      8 2864498  6784799 3920301  874882 0.223
+      9 1363294  5642266 4278972  970960 0.227
+     10  344014  4969825 4625811 1362981 0.295
+Total reserve: 18,680,856  total Mack s.e.: 2,441,364  CV: 0.131 
+Sigma estimates: 400.4 194.3 204.9 123.2 117.2 90.5 21.1 33.9 20.1 
+
+Mack's original rule for the last sigma (sensitivity):
+ origin  latest ultimate reserve mack_se    cv
+      1 3901463  3901463       0       0    NA
+      2 5339085  5433719   94634   75535 0.798
+      3 4909315  5378826  469511  121699 0.259
+      4 4588268  5297906  709638  133549 0.188
+      5 3873311  4858200  984889  261406 0.265
+      6 3691712  5111171 1419459  411010 0.290
+      7 3483130  5660771 2177641  558317 0.256
+      8 2864498  6784799 3920301  875328 0.223
+      9 1363294  5642266 4278972  971258 0.227
+     10  344014  4969825 4625811 1363155 0.295
+Total reserve: 18,680,856  total Mack s.e.: 2,447,095  CV: 0.131 
+Sigma estimates: 400.4 194.3 204.9 123.2 117.2 90.5 21.1 33.9 21.1 
+
+The Mack standard errors cover process and parameter risk under the model. They do not include
+tail uncertainty, model error or calendar-year effects.
+
+
+== 3. Sensitivity of the total reserve to the averaging method (tail 1.00) ==
+                            method total_reserve change_vs_base
+ Volume-weighted, all years (base)      18680856         0.0000
+         Simple average, all years      18883073         0.0108
+              Latest diagonal only      21927654         0.1738
+     Volume-weighted, last 3 years      17897559        -0.0419
+
+
+== 4. Sensitivity of the total reserve to the tail factor (volume-weighted factors) ==
+ tail total_reserve change_vs_base
+ 1.00      18680856         0.0000
+ 1.01      19211245         0.0284
+ 1.02      19741635         0.0568
+ 1.05      21332803         0.1420
+ 1.10      23984750         0.2839
+The tail is an assumption the triangle cannot test. It is the largest single driver of the total.
+
+Done. Please send output/step3_log.txt and the two PNG files in output/.

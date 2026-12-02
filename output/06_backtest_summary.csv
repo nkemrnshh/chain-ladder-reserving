@@ -1,0 +1,4 @@
+"method","total_expected","total_actual","ae_total","ae_origins_2_to_9","mean_error","mae","rmse","origins_actual_above"
+"Chain-ladder",4841124,5649531,1.167,1.153,89823,153987,196837,7
+"Bornhuetter-Ferguson",4540186,5649531,1.244,1.229,123261,167041,222078,8
+"Cape Cod",4529064,5649531,1.247,1.232,124496,168058,223018,8
